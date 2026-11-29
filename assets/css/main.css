@@ -6,7 +6,8 @@
 /* CSS Theme variables */
 :root {
 	--primary: #3D7256; /* main green */
-	--accent-pink: #ffb7c6; /* highlight pink */
+	--accent-deep-green: #235347;
+	--accent-pale-green: #e8f0e9;
 }
 
 html, body, div, span, applet, object,
@@ -159,7 +160,7 @@ input, select, textarea {
 
 		a:hover {
 			border-bottom-color: transparent;
-			color: #ffb7c6 !important;
+			color: var(--accent-deep-green) !important;
 		}
 
 	strong, b {
@@ -2394,9 +2395,9 @@ html, body, #wrapper, .inner, * {
     font-size: 18px;
 }
 
-/* Highlight span for pink bold text */
-.highlight-pink {
-	color: var(--accent-pink) !important;
+/* Highlight span for green text */
+.highlight-green {
+	color: var(--accent-deep-green) !important;
     font-weight: 700 !important;
 }
 
@@ -2982,9 +2983,9 @@ html, body, #wrapper, .inner, * {
 	#projects .read-more-btn {
 		display: inline-block;
 		padding: 4px 10px;
-		background-color: #fce4ec;
-		color: #f2849e;
-		border: 2px solid #f2849e;
+		background-color: var(--accent-pale-green);
+		color: var(--accent-deep-green);
+		border: 2px solid var(--accent-deep-green);
 		border-radius: 4px;
 		font-family: Poppins, sans-serif;
 		font-size: 0.65rem;
@@ -2995,8 +2996,8 @@ html, body, #wrapper, .inner, * {
 	}
 	
 	#projects .read-more-btn:hover {
-		background-color: #f2849e;
-		color: white;
+		background-color: var(--accent-deep-green);
+		color: white !important;
 	}
 	/* Project images: make all project images consistent by giving the picture a fixed
 	   height per breakpoint and letting the img absolutely cover that area. */
