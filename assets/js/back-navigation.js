@@ -1,13 +1,8 @@
 document.addEventListener('DOMContentLoaded', function () {
     var pageName = window.location.pathname.split('/').pop();
 
-    document.querySelectorAll('.navbar a[href="#work"]').forEach(function (link) {
-        link.setAttribute('href', 'index.html#work');
-    });
-
-    var currentSection = pageName === 'about.html' ? 'About Me' : 'Projects';
     document.querySelectorAll('.navbar a').forEach(function (link) {
-        if (link.textContent.trim() === currentSection) {
+        if (link.textContent.trim() === 'Projects') {
             link.setAttribute('aria-current', 'page');
         }
     });
