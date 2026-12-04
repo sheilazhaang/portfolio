@@ -2296,7 +2296,7 @@ html, body, #wrapper, .inner, * {
 /* Mobile - 360px */
 @media only screen and (min-width: 0rem) {
     #home {
-        padding: var(--sectionPadding);
+        padding: clamp(3rem, 6vw, 5.5rem) 0 0;
     }
 
     #home .cs-container {
@@ -2530,8 +2530,7 @@ html, body, #wrapper, .inner, * {
 		flex-direction: row;
 		justify-content: space-between;
 		gap: 6rem;
-		/* slightly less negative so the intro sits a bit lower (moved down slightly) */
-		margin-top: -40px;
+		margin-top: 0;
 		/* center the container and keep horizontal padding so content isn't flush; increase by 25px */
 		margin-left: auto;
 		margin-right: auto;
@@ -2549,11 +2548,38 @@ html, body, #wrapper, .inner, * {
 		max-width: none;
 	}
 
+	/* let the image take less space so the intro has more room */
 	#home .cs-image-group {
-        width: min(100%, 23.125rem);
+		width: 38vw;
+		max-width: 28rem;
+		order: 2;
+		flex: 0 0 38vw;
+	}
+
+    #home .cs-image-group {
+        width: 40vw;
+        max-width: 32.5625rem;
+        /* 520px - 672px */
+        height: clamp(32.5rem, 51.9vw, 42rem);
         margin: 0;
-        flex: 0 1 38%;
+        /* sends it to the right in the 2nd position */
         order: 2;
+    }
+
+	#home .cs-picture {
+        position: absolute;
+        top: 25px;
+        left: 10px;
+        width: 370px;
+        height: 560px;
+    }
+
+    #home .cs-picture img {
+        position: absolute;
+        top: -10px;
+        right: 100px;
+        height: 100%;
+        object-fit: cover;
     }
 
 	/* Let the intro paragraph use more horizontal space on desktop */
@@ -3413,3 +3439,27 @@ html, body, #wrapper, .inner, * {
 			}
 
 		}
+
+/* Project listings */
+#projects .projects,
+#projects .cs-h3,
+#all-projects .cs-h3,
+#projects .cs-item-text,
+#all-projects .cs-item-text {
+    color: #000;
+}
+
+#projects .view-all-button,
+#projects .read-more-btn,
+#all-projects .read-more-btn {
+    color: #000 !important;
+    border-color: #000;
+    background-color: transparent;
+}
+
+#projects .view-all-button:hover,
+#projects .read-more-btn:hover,
+#all-projects .read-more-btn:hover {
+    color: #000 !important;
+    background-color: #f3f3f3;
+}
