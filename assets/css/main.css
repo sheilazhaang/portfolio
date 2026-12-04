@@ -126,7 +126,7 @@ input, select, textarea {
 /* Type */
 
 	body, input, select, textarea {
-		color: var(--accent-bright-blue);
+		color: #000;
 		font-family: "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
 		font-size: 16pt;
 		font-weight: 300;
@@ -155,7 +155,7 @@ input, select, textarea {
 		-ms-transition: border-bottom-color 0.2s ease, color 0.2s ease;
 		transition: border-bottom-color 0.2s ease, color 0.2s ease;
 		text-decoration: none;
-		color: #585858;
+		color: var(--accent-bright-blue);
 		border-bottom: dotted 1px rgba(88, 88, 88, 0.5);
 	}
 
@@ -189,6 +189,7 @@ input, select, textarea {
 /* Cohesive portfolio system: navigation, case studies, cards, and footer */
 .navbar a {
 	position: relative;
+	color: var(--accent-bright-blue);
 }
 
 .navbar a[aria-current="page"] {
@@ -216,7 +217,7 @@ input, select, textarea {
 .case-study-page .project-page h1 {
 	max-width: 54rem;
 	margin: 0 auto 0.75rem !important;
-	color: #293741 !important;
+	color: var(--accent-bright-blue) !important;
 	font-size: clamp(2rem, 5vw, 3.25rem) !important;
 	font-weight: 700 !important;
 	line-height: 1.12 !important;
@@ -250,7 +251,7 @@ input, select, textarea {
 	padding: 0 !important;
 	margin-top: 3.5rem !important;
 	margin-bottom: 0.85rem !important;
-	color: #293741 !important;
+	color: var(--accent-bright-blue) !important;
 	font-size: 1.35rem !important;
 	font-weight: 650 !important;
 	line-height: 1.3 !important;
@@ -314,6 +315,7 @@ input, select, textarea {
 
 #projects .featured-projects .cs-h3,
 #all-projects .cs-h3 {
+	color: var(--accent-bright-blue);
 	min-height: 3rem;
 	line-height: 1.3 !important;
 }
@@ -2327,6 +2329,7 @@ html, body, #wrapper, .inner, * {
 	}
 
 	#home .cs-title { /*this can alter the margins for header*/
+        color: var(--accent-bright-blue);
         margin-top: -20px;
         text-transform: none;
         letter-spacing: normal;
