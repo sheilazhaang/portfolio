@@ -6,7 +6,7 @@
 /* CSS Theme variables */
 :root {
 	--primary: #086b91;
-	--accent-bright-blue: #09abe6;
+	--accent-bright-blue: #0cadd5;
 	--accent-deep-blue: #105073;
 	--accent-pale-blue: #e7f6fc;
 }
@@ -126,7 +126,7 @@ input, select, textarea {
 /* Type */
 
 	body, input, select, textarea {
-		color: var(--accent-bright-blue);
+		color: var(--primary);
 		font-family: "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
 		font-size: 16pt;
 		font-weight: 300;
@@ -161,7 +161,7 @@ input, select, textarea {
 
 		a:hover {
 			border-bottom-color: transparent;
-			color: var(--accent-bright-blue) !important;
+			color: var(--accent-deep-blue) !important;
 		}
 
 	strong, b {
@@ -192,7 +192,7 @@ input, select, textarea {
 }
 
 .navbar a[aria-current="page"] {
-	color: var(--accent-bright-blue);
+	color: var(--primary);
 }
 
 .navbar a[aria-current="page"]::after {
@@ -226,7 +226,7 @@ input, select, textarea {
 
 .case-study-page .project-page .project-meta {
 	margin: 0 auto 2.5rem !important;
-	color: var(--accent-bright-blue) !important;
+	color: var(--primary) !important;
 	font-size: 0.75rem !important;
 	font-weight: 600 !important;
 	letter-spacing: 0.09em !important;
@@ -364,7 +364,7 @@ input, select, textarea {
 }
 
 .footer-col-right h4 {
-	color: var(--accent-bright-blue) !important;
+	color: var(--primary) !important;
 }
 
 @media screen and (max-width: 736px) {
@@ -2093,7 +2093,7 @@ input, select, textarea {
 		#header .logo {
 			display: block;
 			border-bottom: 0;
-			color: var(--accent-bright-blue);
+			color: var(--primary);
 			font-weight: 900;
 			letter-spacing: 0.02em;
 			margin: 0 0 2.5em 0;
@@ -2172,7 +2172,7 @@ input, select, textarea {
 						font-weight: 400;
 						letter-spacing: 0;
 						text-transform: none;
-						color: var(--accent-bright-blue);
+						color: var(--primary);
 					}
 
 					#header nav ul li a[href="#menu"] {
@@ -2248,7 +2248,7 @@ html{
 	padding: 0;
 	border: 0;
 	background: transparent;
-	color: var(--accent-bright-blue);
+	color: var(--primary);
 	font: 400 1.35rem/1 Arial, sans-serif;
 	cursor: pointer;
 	opacity: 0.72;
@@ -2316,7 +2316,7 @@ html, body, #wrapper, .inner, * {
 		text-align: left; /* Align text to the left */
 		width: 100%;
 		max-width: none;
-		color: var(--accent-bright-blue);
+		color: var(--primary);
 		padding-left: 30px; /* REDUCE FROM 80px to 40px */
 		font-size: 60px;  /* this alters the header size */
 		font-family: Arial, Helvetica, sans-serif;
@@ -2357,7 +2357,7 @@ html, body, #wrapper, .inner, * {
     letter-spacing: normal;
     margin: 0;
     /* REMOVE THIS LINE: margin-top: 18px; */
-	color: var(--accent-bright-blue);
+	color: var(--primary);
 	border-color: var(--primary);
     min-width: 9.375rem;
     padding: 0 1.5rem;
@@ -2391,14 +2391,14 @@ html, body, #wrapper, .inner, * {
     border-radius: .35rem;
     background-color: transparent;
 	border: 2px solid var(--primary);
-	color: var(--accent-bright-blue);
+	color: var(--primary);
     text-decoration: none;
     font-size: 18px;
 }
 
 /* Highlight span for blue text */
 .highlight-blue {
-	color: var(--accent-bright-blue) !important;
+	color: var(--accent-deep-blue) !important;
     font-weight: 700 !important;
 }
 
@@ -2582,7 +2582,7 @@ html, body, #wrapper, .inner, * {
         order: 2;
     }
 
-
+	
 	/* Let the intro paragraph use more horizontal space on desktop */
 		#home .paragraph-text {
 			max-width: none; /* KEEP THIS as is */
@@ -2610,7 +2610,7 @@ html, body, #wrapper, .inner, * {
     font-size: 30px;
     font-weight: 700;
     font-family: poppins;
-	color: var(--accent-bright-blue);
+	color: var(--primary);
     text-transform: none;
     text-align: center;
 }
@@ -2662,7 +2662,7 @@ html, body, #wrapper, .inner, * {
 
 	/* Ensure About heading uses updated primary blue regardless of inline style */
 	#about .cs-text {
-	    color: var(--accent-bright-blue) !important;
+	    color: var(--primary) !important;
 	}
 	#about .cs-text:last-of-type,
 	#about .cs-text:last-of-type {
@@ -2755,7 +2755,7 @@ html, body, #wrapper, .inner, * {
         text-align: center;
 		letter-spacing: normal;
         margin: 0;
-		color: var(--accent-bright-blue);
+		color: var(--primary);
  		border-color: var(--primary);
 	min-width: 9.375rem;
 	padding: 0 1.5rem;
@@ -2852,7 +2852,7 @@ html, body, #wrapper, .inner, * {
 		margin-top: 60px;
 		margin-bottom: 47px; /* ADD THIS LINE */
 		font-size: 30px; 
-		color: var(--accent-bright-blue);
+		color: var(--primary);
 		text-align: center;
 		font-family: POPPINS;
 		display: flex;
@@ -2878,7 +2878,7 @@ html, body, #wrapper, .inner, * {
 			margin-bottom: 0;
 			font-size: 28px; 
 			font-weight: 800;
-			color: var(--accent-bright-blue); /* Adjust the color */
+			color: var(--primary); /* Adjust the color */
 			text-align: center; /* Center-align the text horizontally */
 			font-family: poppins; /* Change the font */
 			display: flex; /* Use flexbox for centering */
@@ -2930,7 +2930,7 @@ html, body, #wrapper, .inner, * {
 		font-weight: 650;
 		padding: 0.32rem 0.7rem;
 		background-color: var(--accent-pale-blue);
-		color: var(--accent-bright-blue);
+		color: var(--primary);
 		/* pill-shaped tags */
 		border-radius: 9999px;
 		border: 1px solid var(--primary);
@@ -2985,7 +2985,7 @@ html, body, #wrapper, .inner, * {
 		display: inline-block;
 		padding: 4px 10px;
 		background-color: var(--accent-pale-blue);
-		color: var(--accent-bright-blue);
+		color: var(--accent-deep-blue);
 		border: 2px solid var(--accent-deep-blue);
 		border-radius: 4px;
 		font-family: Poppins, sans-serif;
@@ -3047,7 +3047,7 @@ html, body, #wrapper, .inner, * {
 			font-weight: 700;
 			margin: 0;
 			margin-top: auto;
-			color: var(--accent-bright-blue);
+			color: var(--primary);
 			display: inline-flex;
 			justify-content: flex-start;
 			align-items: center;
@@ -3150,7 +3150,7 @@ html, body, #wrapper, .inner, * {
 
 /* Shared structure for the three featured case studies */
 .case-study-page .project-meta {
-	color: var(--accent-bright-blue);
+	color: var(--primary);
 	font-size: 0.8rem;
 	font-weight: 600;
 	letter-spacing: 0.04em;
@@ -3214,7 +3214,7 @@ html, body, #wrapper, .inner, * {
 #gallery-1152 .cs-title {
 	width: min(100% - 4.5rem, 80rem);
 	margin: 0 auto 1.5rem;
-	color: var(--accent-bright-blue);
+	color: var(--primary);
 	font-size: 1.75rem;
 	font-weight: 700;
 	letter-spacing: -0.02em;
@@ -3394,7 +3394,7 @@ html, body, #wrapper, .inner, * {
 	position: relative;
 	  line-height: 1.5em;
 	  text-align: left;
-		color:var(--accent-bright-blue);
+		color:var(--primary);
 }
 
 /* Reduce footer top spacing so gallery sits closer to footer */
