@@ -5,9 +5,8 @@ document.addEventListener('DOMContentLoaded', function () {
         link.setAttribute('href', 'index.html#work');
     });
 
-    var currentSection = pageName === 'about.html' ? 'About Me' : 'Projects';
     document.querySelectorAll('.navbar a').forEach(function (link) {
-        if (link.textContent.trim() === currentSection) {
+        if (link.textContent.trim() === 'Projects') {
             link.setAttribute('aria-current', 'page');
         }
     });
