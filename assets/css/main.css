@@ -126,7 +126,7 @@ input, select, textarea {
 /* Type */
 
 	body, input, select, textarea {
-		color: var(--primary);
+		color: var(--accent-bright-blue);
 		font-family: "Noto Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
 		font-size: 16pt;
 		font-weight: 300;
@@ -161,7 +161,7 @@ input, select, textarea {
 
 		a:hover {
 			border-bottom-color: transparent;
-			color: var(--accent-deep-blue) !important;
+			color: var(--accent-bright-blue) !important;
 		}
 
 	strong, b {
@@ -192,7 +192,7 @@ input, select, textarea {
 }
 
 .navbar a[aria-current="page"] {
-	color: var(--primary);
+	color: var(--accent-bright-blue);
 }
 
 .navbar a[aria-current="page"]::after {
@@ -226,7 +226,7 @@ input, select, textarea {
 
 .case-study-page .project-page .project-meta {
 	margin: 0 auto 2.5rem !important;
-	color: var(--primary) !important;
+	color: var(--accent-bright-blue) !important;
 	font-size: 0.75rem !important;
 	font-weight: 600 !important;
 	letter-spacing: 0.09em !important;
@@ -364,7 +364,7 @@ input, select, textarea {
 }
 
 .footer-col-right h4 {
-	color: var(--primary) !important;
+	color: var(--accent-bright-blue) !important;
 }
 
 @media screen and (max-width: 736px) {
@@ -2093,7 +2093,7 @@ input, select, textarea {
 		#header .logo {
 			display: block;
 			border-bottom: 0;
-			color: var(--primary);
+			color: var(--accent-bright-blue);
 			font-weight: 900;
 			letter-spacing: 0.02em;
 			margin: 0 0 2.5em 0;
@@ -2172,7 +2172,7 @@ input, select, textarea {
 						font-weight: 400;
 						letter-spacing: 0;
 						text-transform: none;
-						color: var(--primary);
+						color: var(--accent-bright-blue);
 					}
 
 					#header nav ul li a[href="#menu"] {
@@ -2248,7 +2248,7 @@ html{
 	padding: 0;
 	border: 0;
 	background: transparent;
-	color: var(--primary);
+	color: var(--accent-bright-blue);
 	font: 400 1.35rem/1 Arial, sans-serif;
 	cursor: pointer;
 	opacity: 0.72;
@@ -2316,7 +2316,7 @@ html, body, #wrapper, .inner, * {
 		text-align: left; /* Align text to the left */
 		width: 100%;
 		max-width: none;
-		color: var(--primary);
+		color: var(--accent-bright-blue);
 		padding-left: 30px; /* REDUCE FROM 80px to 40px */
 		font-size: 60px;  /* this alters the header size */
 		font-family: Arial, Helvetica, sans-serif;
@@ -2357,7 +2357,7 @@ html, body, #wrapper, .inner, * {
     letter-spacing: normal;
     margin: 0;
     /* REMOVE THIS LINE: margin-top: 18px; */
-	color: var(--primary);
+	color: var(--accent-bright-blue);
 	border-color: var(--primary);
     min-width: 9.375rem;
     padding: 0 1.5rem;
@@ -2391,14 +2391,14 @@ html, body, #wrapper, .inner, * {
     border-radius: .35rem;
     background-color: transparent;
 	border: 2px solid var(--primary);
-	color: var(--primary);
+	color: var(--accent-bright-blue);
     text-decoration: none;
     font-size: 18px;
 }
 
 /* Highlight span for blue text */
 .highlight-blue {
-	color: var(--accent-deep-blue) !important;
+	color: var(--accent-bright-blue) !important;
     font-weight: 700 !important;
 }
 
@@ -2490,21 +2490,45 @@ html, body, #wrapper, .inner, * {
 	}
 
     #home .cs-image-group {
-        width: min(100%, 20rem);
-        margin: 0 auto 2rem;
+        width: 100%;
+        max-width: 34.375rem;
+        /* 78px - 108px */
+        margin: 0 auto clamp(4.875rem, 16.5vw, 6.75rem);
+        position: relative;
+        display: block;
+        /* width divided by height */
+        aspect-ratio: 0.90358127;
     }
 
     #home .cs-picture {
+        /* big background image */
+		margin-top: 25px;
+		margin-left: 10px;
+        width: 370px;
+        height: 560px;
+        position: absolute;
+        top: 0;
+        left: 0;
         display: block;
     }
 
-    #home .cs-picture img {
-        display: block;
+
+	#home .cs-picture img { /*this moves the bitmoji up and down*/
+        position: absolute;
+        top: 0;
+        right: 100px;
+        height: 100%;
         width: 100%;
-        height: auto;
         border-radius: 0.625rem;
-        border-bottom: 4px solid var(--accent-bright-blue);
+        object-fit: cover;
+        margin-top: -10px;
     }
+
+	/* Ensure the decorative picture doesn't block clicks on buttons */
+	#home .cs-picture,
+	#home .cs-picture img {
+		pointer-events: none;
+	}
 }
 
 /* Desktop - 1024px */
@@ -2540,12 +2564,24 @@ html, body, #wrapper, .inner, * {
 		max-width: none;
 	}
 
+	/* let the image take less space so the intro has more room */
 	#home .cs-image-group {
-        width: min(32vw, 23rem);
+		width: 38vw;
+		max-width: 28rem;
+		order: 2;
+		flex: 0 0 38vw;
+	}
+
+    #home .cs-image-group {
+        width: 40vw;
+        max-width: 32.5625rem;
+        /* 520px - 672px */
+        height: clamp(32.5rem, 51.9vw, 42rem);
         margin: 0;
+        /* sends it to the right in the 2nd position */
         order: 2;
-        flex: 0 0 auto;
     }
+
 
 	/* Let the intro paragraph use more horizontal space on desktop */
 		#home .paragraph-text {
@@ -2574,7 +2610,7 @@ html, body, #wrapper, .inner, * {
     font-size: 30px;
     font-weight: 700;
     font-family: poppins;
-	color: var(--primary);
+	color: var(--accent-bright-blue);
     text-transform: none;
     text-align: center;
 }
@@ -2583,6 +2619,7 @@ html, body, #wrapper, .inner, * {
 @media only screen and (min-width: 0rem) {
 	#about,
 	#about {
+		margin-top: -150px;
 		padding: var(--sectionPadding);
 	  overflow: hidden;
 	}
@@ -2603,7 +2640,8 @@ html, body, #wrapper, .inner, * {
 	#about .cs-content {
 	  /* set text align to left if content needs to be left aligned */
 	  text-align: left;
-	  width: 100%;
+	  width: 60%;
+	  max-width: 100px;
 	  display: flex;
 	  flex-direction: column;
 	  /* centers content horizontally, set to flex-start to left align */
@@ -2611,6 +2649,7 @@ html, body, #wrapper, .inner, * {
 	  font-family: Arial, Helvetica, sans-serif;
 	  color: black;
 	  font-size: 16px;
+	  margin-right: 100px;
 	}
 	#about .cs-text,
 	#about .cs-text {
@@ -2623,7 +2662,7 @@ html, body, #wrapper, .inner, * {
 
 	/* Ensure About heading uses updated primary blue regardless of inline style */
 	#about .cs-text {
-	    color: var(--primary) !important;
+	    color: var(--accent-bright-blue) !important;
 	}
 	#about .cs-text:last-of-type,
 	#about .cs-text:last-of-type {
@@ -2716,7 +2755,7 @@ html, body, #wrapper, .inner, * {
         text-align: center;
 		letter-spacing: normal;
         margin: 0;
-		color: var(--primary);
+		color: var(--accent-bright-blue);
  		border-color: var(--primary);
 	min-width: 9.375rem;
 	padding: 0 1.5rem;
@@ -2813,7 +2852,7 @@ html, body, #wrapper, .inner, * {
 		margin-top: 60px;
 		margin-bottom: 47px; /* ADD THIS LINE */
 		font-size: 30px; 
-		color: var(--primary);
+		color: var(--accent-bright-blue);
 		text-align: center;
 		font-family: POPPINS;
 		display: flex;
@@ -2839,7 +2878,7 @@ html, body, #wrapper, .inner, * {
 			margin-bottom: 0;
 			font-size: 28px; 
 			font-weight: 800;
-			color: var(--primary); /* Adjust the color */
+			color: var(--accent-bright-blue); /* Adjust the color */
 			text-align: center; /* Center-align the text horizontally */
 			font-family: poppins; /* Change the font */
 			display: flex; /* Use flexbox for centering */
@@ -2891,7 +2930,7 @@ html, body, #wrapper, .inner, * {
 		font-weight: 650;
 		padding: 0.32rem 0.7rem;
 		background-color: var(--accent-pale-blue);
-		color: var(--primary);
+		color: var(--accent-bright-blue);
 		/* pill-shaped tags */
 		border-radius: 9999px;
 		border: 1px solid var(--primary);
@@ -2946,7 +2985,7 @@ html, body, #wrapper, .inner, * {
 		display: inline-block;
 		padding: 4px 10px;
 		background-color: var(--accent-pale-blue);
-		color: var(--accent-deep-blue);
+		color: var(--accent-bright-blue);
 		border: 2px solid var(--accent-deep-blue);
 		border-radius: 4px;
 		font-family: Poppins, sans-serif;
@@ -3008,7 +3047,7 @@ html, body, #wrapper, .inner, * {
 			font-weight: 700;
 			margin: 0;
 			margin-top: auto;
-			color: var(--primary);
+			color: var(--accent-bright-blue);
 			display: inline-flex;
 			justify-content: flex-start;
 			align-items: center;
@@ -3111,7 +3150,7 @@ html, body, #wrapper, .inner, * {
 
 /* Shared structure for the three featured case studies */
 .case-study-page .project-meta {
-	color: var(--primary);
+	color: var(--accent-bright-blue);
 	font-size: 0.8rem;
 	font-weight: 600;
 	letter-spacing: 0.04em;
@@ -3175,7 +3214,7 @@ html, body, #wrapper, .inner, * {
 #gallery-1152 .cs-title {
 	width: min(100% - 4.5rem, 80rem);
 	margin: 0 auto 1.5rem;
-	color: var(--primary);
+	color: var(--accent-bright-blue);
 	font-size: 1.75rem;
 	font-weight: 700;
 	letter-spacing: -0.02em;
@@ -3355,7 +3394,7 @@ html, body, #wrapper, .inner, * {
 	position: relative;
 	  line-height: 1.5em;
 	  text-align: left;
-		color:var(--primary);
+		color:var(--accent-bright-blue);
 }
 
 /* Reduce footer top spacing so gallery sits closer to footer */
