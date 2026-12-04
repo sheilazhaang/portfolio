@@ -315,7 +315,7 @@ input, select, textarea {
 
 #projects .featured-projects .cs-h3,
 #all-projects .cs-h3 {
-	color: var(--accent-bright-blue);
+	color: #000;
 	min-height: 3rem;
 	line-height: 1.3 !important;
 }
@@ -3453,13 +3453,13 @@ html, body, #wrapper, .inner, * {
 #projects .read-more-btn,
 #all-projects .read-more-btn {
     color: #000 !important;
-    border-color: #000;
-    background-color: transparent;
+    border-color: #000 !important;
+    background-color: transparent !important;
 }
 
 #projects .view-all-button:hover,
 #projects .read-more-btn:hover,
 #all-projects .read-more-btn:hover {
     color: #000 !important;
-    background-color: #f3f3f3;
+    background-color: #f3f3f3 !important;
 }
