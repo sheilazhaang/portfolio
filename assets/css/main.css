@@ -2523,63 +2523,33 @@ html, body, #wrapper, .inner, * {
         text-align: left;
     }
 
-	#home .cs-container {
-		/* allow significantly wider layout on desktop */
-		max-width: 100rem;
-		/* set to horizontal arrangement */
-		flex-direction: row;
-		justify-content: space-between;
-		gap: 6rem;
-		margin-top: 0;
-		/* center the container and keep horizontal padding so content isn't flush; increase by 25px */
-		margin-left: auto;
-		margin-right: auto;
-		padding-left: calc(4rem + 25px);
-		padding-right: calc(4rem + 25px);
-	}
+    #home .cs-container {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 29%);
+        align-items: center;
+        gap: clamp(2rem, 5vw, 6rem);
+        max-width: 100rem;
+        padding-inline: clamp(2rem, 6vw, 5.5rem);
+    }
 
-	#home .cs-content { /*this moves the "Hi im sheila" header*/
-		text-align: left;
-		/* reduce the negative top offset so the intro moves slightly down */
-		margin-top: 0;
-		align-items: flex-start;
-		order: 1;
-		flex: 1 1 60%;
-		max-width: none;
-	}
+    #home .cs-content {
+        grid-column: 1;
+        grid-row: 1;
+        min-width: 0;
+        text-align: left;
+        align-items: flex-start;
+    }
 
-	/* let the image take less space so the intro has more room */
-	#home .cs-image-group {
-		width: 38vw;
-		max-width: 28rem;
-		order: 2;
-		flex: 0 0 38vw;
-	}
+    #home .cs-title {
+        white-space: normal;
+    }
 
     #home .cs-image-group {
-        width: 40vw;
-        max-width: 32.5625rem;
-        /* 520px - 672px */
-        height: clamp(32.5rem, 51.9vw, 42rem);
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end;
+        max-width: 23.125rem;
         margin: 0;
-        /* sends it to the right in the 2nd position */
-        order: 2;
-    }
-
-	#home .cs-picture {
-        position: absolute;
-        top: 25px;
-        left: 10px;
-        width: 370px;
-        height: 560px;
-    }
-
-    #home .cs-picture img {
-        position: absolute;
-        top: -10px;
-        right: 100px;
-        height: 100%;
-        object-fit: cover;
     }
 
 	/* Let the intro paragraph use more horizontal space on desktop */
