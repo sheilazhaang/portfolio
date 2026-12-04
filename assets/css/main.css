@@ -2794,9 +2794,7 @@ html, body, #wrapper, .inner, * {
 	#about .cs-picture,
 	#about .cs-picture {
 	  width: 100%;
-	  aspect-ratio: 2 / 3;
-		margin-left: 20px; /* CHANGE FROM 70px to 0px or negative value like -30px */
-		margin-top: 80px;
+	  aspect-ratio: 4 / 3;
 		max-width: 25.625rem;
 		max-height: none;
 		border-radius: 1.5rem;
@@ -2815,7 +2813,7 @@ html, body, #wrapper, .inner, * {
 	  top: 0;
 	  left: 0;
 	  object-fit: cover;
-	  object-position: center;
+	  object-position: center 60%;
 	}
   }
   /* Small Desktop - 1024px */
@@ -2830,7 +2828,7 @@ html, body, #wrapper, .inner, * {
 	}
 	#about .cs-content,
 	#about .cs-content {
-		margin-top: 30px;
+		margin-top: 0;
 	  	text-align: left;
 		width: 90%; /* CHANGE FROM 80% to 90% or even 95% */
 		max-width: 900px; /* INCREASE FROM 800px to 900px or 1000px */
@@ -2847,9 +2845,13 @@ html, body, #wrapper, .inner, * {
 	#about .cs-picture {
 	  height: auto;
 	  width: 55%;
+	  aspect-ratio: auto;
+	}
+	#about .cs-text {
+	  margin-top: 0;
 	}
   }
-  
+
   /* WHERE I'VE WORKED SO FAR */
 	.workplaces{
 		margin-top: 60px;

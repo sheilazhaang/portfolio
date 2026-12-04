@@ -1,10 +1,6 @@
 document.addEventListener('DOMContentLoaded', function () {
     var pageName = window.location.pathname.split('/').pop();
 
-    document.querySelectorAll('.navbar a[href="#work"]').forEach(function (link) {
-        link.setAttribute('href', 'index.html#work');
-    });
-
     document.querySelectorAll('.navbar a').forEach(function (link) {
         if (link.textContent.trim() === 'Projects') {
             link.setAttribute('aria-current', 'page');
