@@ -3381,6 +3381,10 @@ html, body, #wrapper, .inner, * {
     display: grid;
     gap: 2rem;
     align-items: center;
+}
+
+#home .cs-container,
+#main > .portfolio-sections {
     width: min(100% - 3rem, 76rem);
     margin-inline: auto;
 }
@@ -3446,7 +3450,6 @@ html, body, #wrapper, .inner, * {
     }
 
     #home .cs-container {
-        width: min(83%, 76rem);
         grid-template-columns: minmax(0, 2.5fr) minmax(0, 1fr);
         column-gap: clamp(2rem, 4vw, 4rem);
     }
@@ -3463,9 +3466,7 @@ html, body, #wrapper, .inner, * {
 
 /* Homepage work previews */
 #main > .portfolio-sections {
-    width: min(100% - 3rem, 76rem);
     padding: 0 !important;
-    margin-inline: auto;
 }
 
 #main .portfolio-sections #projects .cs-container {
@@ -3537,6 +3538,7 @@ html, body, #wrapper, .inner, * {
         min-height: clamp(25rem, 43vw, 40rem);
     }
 
+    #home .cs-container,
     #main > .portfolio-sections {
         width: min(80%, 76rem);
     }
