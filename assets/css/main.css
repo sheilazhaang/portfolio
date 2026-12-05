@@ -3488,10 +3488,10 @@ html, body, #wrapper, .inner, * {
     margin: 0;
     color: #000;
     font-size: 1.25rem;
-    font-weight: 300;
+    font-weight: 800;
     line-height: 1.4;
     letter-spacing: normal;
-    text-transform: none;
+    text-transform: uppercase;
 }
 
 .section-link,
