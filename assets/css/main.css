@@ -2293,61 +2293,7 @@ html, body, #wrapper, .inner, * {
 <---  Introduction   HELLO I'M SHEILA  -->
 <--- -------------------------- -*/
 
-/* Mobile - 360px */
 @media only screen and (min-width: 0rem) {
-    #home {
-        padding: clamp(3rem, 6vw, 5.5rem) 0 0;
-    }
-
-    #home .cs-container {
-		width: 100%;
-		/* allow the intro to span wider on narrow screens but cap with viewport */
-		max-width: 90vw;
-		margin: auto;
-	/* keep some breathing room from the left/right edges; increase by 25px */
-		padding-left: calc(1.5rem + 25px);
-		padding-right: calc(1.5rem + 25px);
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        flex-direction: column;
-    }
-
-	#home .cs-content {
-		/* set text align to left if content needs to be left aligned */
-		text-align: left; /* Align text to the left */
-		width: 100%;
-		max-width: none;
-		color: var(--accent-bright-blue);
-		padding-left: 30px; /* REDUCE FROM 80px to 40px */
-		font-size: 60px;  /* this alters the header size */
-		font-family: Arial, Helvetica, sans-serif;
-		display: flex;
-		flex-direction: column;
-		align-items: flex-start;
-		text-transform: none;
-	}
-
-	#home .cs-title { /*this can alter the margins for header*/
-        color: var(--accent-bright-blue);
-        margin-top: -20px;
-        text-transform: none;
-        letter-spacing: normal;
-		margin-bottom: 10px; /* reduce large negative gap so content flows naturally */
-	/* Keep the greeting on a single line */
-	white-space: nowrap;
-    }
-
-	#home .paragraph-text {
-		color: #000000;
-		font-size: 23px;
-		margin: 0;
-		padding: 0;
-		margin-top: 0px;
-		margin-right: 700px;
-		max-width: 900px; /* CHANGE FROM 800px to 900px or 950px */
-	}
-
 #home .cs-button-solid, .cs-email, .cs-resume {
     font-size: 1rem;
     border: 2px solid black;
@@ -2492,74 +2438,7 @@ html, body, #wrapper, .inner, * {
 		box-shadow: none;
 	}
 
-    #home .cs-image-group {
-        width: 100%;
-        max-width: 23.125rem;
-        margin: 0 auto 2rem;
-    }
-
-    #home .cs-picture {
-        display: block;
-    }
-
-    #home .cs-picture img {
-        display: block;
-        width: 100%;
-        height: auto;
-        border-radius: 0.625rem;
-    }
-
-	/* Ensure the decorative picture doesn't block clicks on buttons */
-	#home .cs-picture,
-	#home .cs-picture img {
-		pointer-events: none;
-	}
 }
-
-/* Desktop - 1024px */
-@media only screen and (min-width: 64rem) {
-    #home {
-        /* aligns the button */
-        text-align: left;
-    }
-
-    #home .cs-container {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(0, 29%);
-        align-items: center;
-        gap: clamp(2rem, 5vw, 6rem);
-        max-width: 100rem;
-        padding-inline: clamp(2rem, 6vw, 5.5rem);
-    }
-
-    #home .cs-content {
-        grid-column: 1;
-        grid-row: 1;
-        min-width: 0;
-        text-align: left;
-        align-items: flex-start;
-    }
-
-    #home .cs-title {
-        white-space: normal;
-    }
-
-    #home .cs-image-group {
-        grid-column: 2;
-        grid-row: 1;
-        justify-self: end;
-        max-width: 23.125rem;
-        margin: 0;
-    }
-
-	/* Let the intro paragraph use more horizontal space on desktop */
-		#home .paragraph-text {
-			max-width: none; /* KEEP THIS as is */
-			width: 100%;
-			line-height: 1.6; /* ADD THIS for better readability if text is wider */
-		}
-}
-
 
 /*About me */
 /*-- -------------------------- -->
@@ -3432,4 +3311,133 @@ html, body, #wrapper, .inner, * {
 #all-projects .read-more-btn:hover {
     color: #000 !important;
     background-color: #f3f3f3 !important;
+}
+
+/* Homepage header and hero */
+#header.home-header {
+    padding: 0;
+}
+
+#header.home-header > .inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    max-width: none;
+    min-height: 4.5rem;
+    padding-inline: clamp(1rem, 3vw, 2.625rem);
+}
+
+#header.home-header .logo {
+    margin: 0;
+    color: #000;
+    font-size: clamp(1rem, 2vw, 1.375rem);
+    font-weight: 400;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+#header.home-header .logo .symbol {
+    display: none;
+}
+
+#header.home-header nav {
+    position: static;
+    padding: 0;
+}
+
+#header.home-header nav a,
+#header.home-header nav a:hover {
+    color: #000 !important;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+#header.home-header nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+}
+
+#header.home-header nav a[aria-current="page"]::after {
+    display: none;
+}
+
+#home {
+    padding: 3rem 0;
+}
+
+#home .cs-container {
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+    width: min(100% - 3rem, 76rem);
+    margin-inline: auto;
+}
+
+#home .cs-content {
+    grid-row: 1;
+    min-width: 0;
+}
+
+#home .cs-title {
+    margin: 0 0 1.5rem;
+    color: var(--accent-bright-blue);
+    font-size: clamp(2.25rem, 4.25vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+#home .paragraph-text {
+    color: #000;
+    font-size: clamp(1rem, 1.4vw, 1.125rem);
+    line-height: 1.6;
+    margin: 0 0 1.75rem;
+}
+
+#home .paragraph-text:last-of-type {
+    margin-bottom: 1rem;
+}
+
+#home .cs-image-group {
+    width: 100%;
+    max-width: 17rem;
+    margin-inline: auto;
+}
+
+#home .cs-picture,
+#home .cs-picture img {
+    display: block;
+    width: 100%;
+}
+
+#home .cs-picture img {
+    height: auto;
+}
+
+#home .home-buttons {
+    margin: 0;
+}
+
+@media (min-width: 48rem) {
+    #home {
+        display: grid;
+        align-items: center;
+        min-height: calc(100svh - 4.5rem);
+        padding: clamp(3rem, 7vh, 5.5rem) 0 clamp(2rem, 4vh, 3rem);
+    }
+
+    #home .cs-container {
+        width: min(83%, 76rem);
+        grid-template-columns: minmax(0, 2.5fr) minmax(0, 1fr);
+        column-gap: clamp(2rem, 4vw, 4rem);
+    }
+
+    #home .cs-image-group {
+        grid-column: 2;
+        grid-row: 1;
+    }
 }
