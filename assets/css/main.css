@@ -3460,3 +3460,90 @@ html, body, #wrapper, .inner, * {
         margin: 0;
     }
 }
+
+/* Homepage work previews */
+#main > .portfolio-sections {
+    width: min(100% - 3rem, 76rem);
+    padding: 0 !important;
+    margin-inline: auto;
+}
+
+#main .portfolio-sections #projects .cs-container {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+}
+
+.portfolio-sections #projects .cs-card-group {
+    gap: clamp(0.875rem, 2vw, 1.5rem);
+}
+
+.portfolio-section-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.portfolio-section-header h2 {
+    margin: 0;
+    color: #000;
+    font-size: 1.25rem;
+    font-weight: 500;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+.section-link,
+.section-link:hover {
+    color: #000 !important;
+    border: 0;
+    font-size: 0.875rem;
+    white-space: nowrap;
+}
+
+.section-link:hover,
+#projects .section-link:hover {
+    text-decoration: underline !important;
+    text-underline-offset: 0.2em;
+}
+
+#gallery-1152.art-preview {
+    padding: clamp(2.5rem, 6vw, 5rem) 0 0;
+}
+
+#gallery-1152.art-preview .cs-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(0.75rem, 2vw, 1.5rem);
+    width: 100%;
+}
+
+#gallery-1152.art-preview .cs-image {
+    aspect-ratio: 5 / 4;
+    margin: 0;
+}
+
+#gallery-1152.art-preview .cs-image img {
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+@media (min-width: 48rem) {
+    #home {
+        min-height: clamp(25rem, 43vw, 40rem);
+    }
+
+    #main > .portfolio-sections {
+        width: min(80%, 76rem);
+    }
+}
+
+@media (max-width: 30rem) {
+    #gallery-1152.art-preview .cs-gallery {
+        grid-template-columns: 1fr;
+    }
+}
