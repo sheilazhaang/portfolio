@@ -3060,14 +3060,9 @@ html, body, #wrapper, .inner, * {
 	color: #767676;
 }
 
-#gallery-1152 .cs-title {
+#gallery-1152.full-art-gallery .portfolio-section-header {
 	width: min(100% - 4.5rem, 80rem);
-	margin: 0 auto 1.5rem;
-	color: var(--accent-bright-blue);
-	font-size: 1.75rem;
-	font-weight: 700;
-	letter-spacing: -0.02em;
-	text-transform: none;
+	margin-inline: auto;
 }
 
 #gallery-1152 .cs-gallery {
@@ -3169,7 +3164,7 @@ html, body, #wrapper, .inner, * {
 		padding-top: 3.5rem;
 	}
 
-	#gallery-1152 .cs-title,
+	#gallery-1152.full-art-gallery .portfolio-section-header,
 	#gallery-1152 .cs-gallery {
 		width: min(100% - 2rem, 80rem);
 	}
@@ -3488,11 +3483,13 @@ html, body, #wrapper, .inner, * {
     margin-bottom: 1.25rem;
 }
 
+.portfolio-section-header h1,
 .portfolio-section-header h2 {
     margin: 0;
     color: #000;
     font-size: 1.25rem;
-    font-weight: 500;
+    font-weight: 300;
+    line-height: 1.4;
     letter-spacing: normal;
     text-transform: none;
 }
